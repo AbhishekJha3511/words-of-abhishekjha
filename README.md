@@ -1,4 +1,4 @@
-# Abhishek Jha — Words That Remain
+# Jha-e-Ishq — Words That Remain
 
 A responsive vintage-inspired poetry website powered directly by a published Google Sheets CSV. No Google Cloud project, API key, service account, Google Drive, image hosting, or separate database is required.
 
