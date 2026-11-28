@@ -159,7 +159,7 @@ function drawPoetryArtwork(canvas: HTMLCanvasElement, piece: Piece) {
 
   ctx.fillStyle = '#9b7958';
   ctx.font = '600 19px Arial';
-  ctx.fillText('ABHISHEK JHA', width / 2, 205);
+  ctx.fillText('Jha-e-Ishq', width / 2, 205);
 
   ctx.font = '13px Arial';
   ctx.fillStyle = '#9a8c79';
@@ -270,7 +270,7 @@ function drawPoetryArtwork(canvas: HTMLCanvasElement, piece: Piece) {
 
   ctx.fillStyle = '#72583f';
   ctx.font = 'italic 48px cursive';
-  ctx.fillText('Abhishek Jha', width / 2, signatureTop);
+  ctx.fillText('Jha-e-Ishq', width / 2, signatureTop);
 
   ctx.fillStyle = '#9a8c79';
   ctx.font = '13px Arial';
@@ -477,7 +477,7 @@ export default function App() {
         ) {
           await navigator.share({
             title: artworkPiece.title,
-            text: 'A piece of writing by Abhishek Jha',
+            text: 'A piece of writing by Jha-e-Ishq',
             files: [file],
           });
         } else {
@@ -500,7 +500,7 @@ export default function App() {
     <div className="site">
       <header className="topbar">
         <a className="brand" href="#">
-          <span>ABHISHEK JHA</span>
+          <span>Jha-e-Ishq</span>
           <small>A PERSONAL COLLECTION OF WORDS</small>
         </a>
 
@@ -571,7 +571,7 @@ export default function App() {
           <div className="hero-foot">
             <span>EST. 2026</span>
             <span>SCROLL TO DISCOVER ↓</span>
-            <span>ABHISHEK JHA</span>
+            <span>Jha-e-Ishq</span>
           </div>
         </section>
 
@@ -647,7 +647,7 @@ export default function App() {
 
                   <div className="piece-content">
                     <div className="meta">
-                      {piece.date || 'ABHISHEK JHA'}
+                      {piece.date || 'Jha-e-Ishq'}
                     </div>
 
                     <h3>{piece.title}</h3>
@@ -671,7 +671,7 @@ export default function App() {
                             <p>{piece.story}</p>
 
                             <div className="story-signature">
-                              — Abhishek Jha
+                              — Jha-e-Ishq
                             </div>
                           </div>
                         )}
@@ -761,12 +761,12 @@ export default function App() {
             <br />
             what the world may never hear.”
           </p>
-          <small>— ABHISHEK JHA</small>
+          <small>— Jha-e-Ishq</small>
         </section>
 
         <footer>
           <div className="footer-brand">
-            ABHISHEK JHA
+            Jha-e-Ishq
             <small>WORDS THAT REMAIN</small>
           </div>
 
@@ -779,7 +779,7 @@ export default function App() {
             Instagram
           </a>
 
-          <span>© 2026 Abhishek Jha</span>
+          <span>© 2026 Jha-e-Ishq</span>
         </footer>
       </main>
 
@@ -809,7 +809,7 @@ export default function App() {
 
             <div className="poem">{selected.body}</div>
 
-            <div className="signature">Abhishek Jha</div>
+            <div className="signature">Jha-e-Ishq</div>
 
             {/* Story also available inside the full reader */}
             {selected.story && (
@@ -819,7 +819,7 @@ export default function App() {
                   <span>THE STORY BEHIND THE WORDS</span>
                 </div>
                 <p>{selected.story}</p>
-                <div className="story-signature">— Abhishek Jha</div>
+                <div className="story-signature">— Jha-e-Ishq</div>
               </div>
             )}
 
